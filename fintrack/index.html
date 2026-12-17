@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#007857" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2310213b%22%20rx%3D%2214%22%2F%3E%3Cpath%20fill%3D%22%2330e5ac%22%20d%3D%22M14%2014h39l-8%2011H14zm0%2015h28l-8%2011h-9L14%2052z%22%2F%3E%3C%2Fsvg%3E%0A" />
+    <title>FinTrack</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('fintrack.local.theme') || ''
+      } catch {}
+    </script>
+    <script defer src="./src/domain/finance.js"></script>
+    <script defer src="./src/domain/validate.js"></script>
+    <script defer src="./src/state.js"></script>
+    <script defer src="./src/data/storage.js"></script>
+    <script defer src="./src/data/demo.js"></script>
+    <script defer src="./src/data/pin.js"></script>
+    <script defer src="./src/data/exports.js"></script>
+    <script defer src="./src/ui/icons.js"></script>
+    <script defer src="./src/ui/nav.js"></script>
+    <script defer src="./src/ui/helpers.js"></script>
+    <script defer src="./src/ui/charts.js"></script>
+    <script defer src="./src/pages/dashboard.js"></script>
+    <script defer src="./src/pages/ledger.js"></script>
+    <script defer src="./src/pages/settings.js"></script>
+    <script defer src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div id="shell"></div>
+    <main id="content" tabindex="-1">
+      <div id="warnings" role="status"></div>
+      <div id="page">Loading FinTrack…</div>
+      <noscript>Enable JavaScript to use FinTrack.</noscript>
+    </main>
+  </body>
+</html>

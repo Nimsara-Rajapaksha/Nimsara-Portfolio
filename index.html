@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nimsara Rajapaksha | ICT Undergraduate | Web Development &amp; Games</title>
+    <meta name="description" content="Explore Evolution Zero, FinTrack and CareNest by Nimsara Rajapaksha, an ICT undergraduate at the University of Vavuniya. Play the game, try the apps and view the source code.">
+    <meta property="og:title" content="Nimsara Rajapaksha | ICT Undergraduate | Web Development &amp; Games">
+    <meta property="og:type" content="profile">
+    <meta property="og:description" content="Explore Evolution Zero, FinTrack and CareNest by Nimsara Rajapaksha, an ICT undergraduate at the University of Vavuniya. Play the game, try the apps and view the source code.">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="assets/nr.svg">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Nimsara Rajapaksha","description":"ICT Undergraduate at the University of Vavuniya","sameAs":["https://www.linkedin.com/in/nimsara-sesath-rajapaksha-2b4492306","https://github.com/Nimsara-Rajapaksha"]}
+    </script>
+    <script>
+        let preference;
+        try { preference = localStorage.getItem("portfolio-theme"); } catch {}
+        document.documentElement.dataset.theme = ["light","dark"].includes(preference)
+            ? preference : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    </script>
+    <script defer src="content.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <canvas id="drift" aria-hidden="true"></canvas>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="loader" aria-hidden="true">NR</div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo"><img src="assets/nr.svg" width="38" height="38" alt=""><span class="wordmark">Nimsara <span>Rajapaksha</span></span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+
+                <li><a href="#beyond">Beyond</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle"
+                        class="theme-toggle"
+                        aria-label="Switch to dark mode">
+                    ☾
+                </button>
+
+                <button id="menuToggle"
+                        class="menu-toggle"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                        aria-controls="navLinks">
+                    ☰
+                </button>
+            </div>
+
+        </nav>
+        <div id="progress"></div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    OPEN TO OPPORTUNITIES
+                </div>
+
+                <h1>
+
+                    Nimsara<br>
+                    <span>Rajapaksha<span class="period">.</span></span>
+                </h1>
+
+                <p class="role">ICT Undergraduate</p>
+                <p class="tagline">Web applications, games and IoT.</p>
+
+
+                <p class="hero-description">I design interfaces in <strong>Figma</strong> and build them with <strong>JavaScript</strong>. My projects range from FinTrack, an offline budgeting app, to Evolution Zero, a game where each life teaches you something new.</p>
+                <p class="interest" aria-hidden="true">Interested in <strong>Software Development</strong></p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work ↓
+                    </a>
+
+                    <div class="cv-actions">
+                        <a id="view-cv" class="btn btn-outline" href="assets/documents/Nimsara-Rajapaksha-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF, opens in a new tab)">View CV</a>
+                        <a id="cv" class="btn btn-outline" href="assets/documents/Nimsara-Rajapaksha-CV.pdf" download>Download CV (PDF)</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Profile Photograph -->
+            <div class="hero-visual">
+
+                <div class="portrait-frame">
+                    <img src="assets/images/profile.jpeg" alt="Nimsara Rajapaksha" fetchpriority="high">
+                </div>
+
+                
+                <div class="profile-card">
+                    <strong>University of Vavuniya</strong>
+                    <span>BICT (Honours)</span>
+                </div>
+
+            </div>
+            <div class="local">
+                <div class="place"><span aria-hidden="true">◎</span> Gampaha, Sri Lanka <time id="localTime"></time></div>
+                <div class="social-links">
+
+                    <a href="https://www.linkedin.com/in/nimsara-sesath-rajapaksha-2b4492306"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://github.com/Nimsara-Rajapaksha"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="#contact">Contact Me →</a>
+                </div>
+            </div>
+        </section>
+
+        <ul class="container portfolio-stats" aria-label="Portfolio highlights">
+            <li><strong>3</strong> Independent projects</li>
+            <li><strong>2</strong> Hardware projects</li>
+            <li><strong>1</strong> Competition award</li>
+            <li><strong>1</strong> Business founded</li>
+        </ul>
+
+        <section class="section container" id="about" aria-labelledby="about-title">
+            <h2 id="about-title">About Me</h2>
+            <div class="about-grid">
+                <div class="panel introduction">
+                    <div class="intro-heading">
+                        <span class="monogram" aria-hidden="true">NR</span>
+                        <h3>I'm Nimsara Rajapaksha.</h3>
+                    </div>
+                    <p>I'm an ICT undergraduate at the <strong>University of Vavuniya</strong> and the owner of <strong>RHEON FOOTWEAR</strong>, where I distribute shoes made by my family.</p>
+                    <p>Managing orders and stock has made me pay attention to what people need to see at a glance. In CareNest, I brought caregiver visits and deliveries together so families can check both in one place.</p>
+                    <p>I also enjoy building with a team. At ICT INSPIRE, I demonstrated how our parking prototype updates available spaces as cars arrive and leave.</p>
+                    <div class="intro-links">
+                        <a href="#education">Education &darr;</a>
+                        <a href="#experience">Experience &darr;</a>
+                        <a href="#beyond">Business &amp; sport &darr;</a>
+                    </div>
+                </div>
+                <div class="panel">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20"/>
+                    </svg>
+                    <h3 class="detail-label">Career ambition</h3>
+                    <p>I want to work with a software team where I can build web applications, learn through code reviews and see how people use what we ship.</p>
+                </div>
+                <div class="panel">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 5 12 0v-6m4-2v7"/>
+                    </svg>
+                    <h3 class="detail-label">Personal strengths</h3>
+                    <p>I enjoy breaking problems into smaller tasks and explaining technical decisions to teammates and visitors at exhibitions.</p>
+                    <h3 class="detail-label">Languages</h3><p>English · Sinhala</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="education" aria-labelledby="education-title">
+            <h2 id="education-title">Education</h2>
+            <div class="education-layout">
+            <ol class="academic-timeline">
+                <li aria-current="step">
+                    <span class="detail-label">Currently pursuing · Second year · 2025–2029 (Expected)</span>
+                    <h3>University of Vavuniya</h3>
+                    <p>Bachelor of Information and Communication Technology (Honours)</p><p>Faculty of Technological Studies · IT Department</p>
+                </li>
+                <li><span class="detail-label">G.C.E. Advanced Level</span><h3>Bandaranayake College — Gampaha</h3><p>Engineering Technology Stream</p></li>
+                <li><span class="detail-label">Completed · 2022</span><h3>ESOFT Metro Campus</h3><p>Diploma in IT</p></li>
+                <li><span class="detail-label">Completed · 2021</span><h3>British Way English Academy</h3><p>Diploma in English</p></li>
+            </ol>
+            <aside class="panel academic-profile" aria-label="Academic overview" hidden></aside>
+            </div>
+        </section>
+
+        <section class="section container" id="skills">
+            <h2>Technical Skills</h2>
+            <p>From browser games to hardware prototypes, here are the tools and techniques behind my work.</p>
+            <div class="cards"></div>
+        </section>
+
+        <section class="section container" id="projects">
+            <h2>Featured Projects</h2>
+            <p class="notice"><a href="https://github.com/Nimsara-Rajapaksha">Browse projects on GitHub</a></p>
+        </section>
+
+        <div id="extras" class="container"></div>
+
+
+        <section class="section container" id="beyond">
+            <h2>Beyond Technology</h2>
+            <div class="cards">
+                <article class="panel" id="rheon">
+                    <div class="venture-copy">
+                        <img src="assets/images/rheon/logo.webp" loading="lazy" alt="RHEON FOOTWEAR logo">
+                        <strong>Entrepreneurship</strong>
+                        <h3>RHEON FOOTWEAR &middot; Owner</h3>
+                        <p>Alongside my ICT studies, I run RHEON FOOTWEAR, a footwear distribution business. Our range includes everyday sneakers, lace-up boots and formal slip-ons.</p>
+                        <p>Business phone <a href="tel:+94724348439">072 434 8439</a></p>
+                        <a href="https://wa.me/94724348439" target="_blank" rel="noopener noreferrer">Business enquiries on WhatsApp &#8599;</a>
+                    </div>
+                    <div class="venture-gallery">
+                        <button type="button"><img loading="lazy" src="assets/images/rheon/sneakers.webp" alt="RHEON FOOTWEAR RN03 sneakers in black, blue and ash"><span>Sneakers</span></button>
+                        <button type="button"><img loading="lazy" src="assets/images/rheon/boots.webp" alt="RHEON FOOTWEAR RB06 lace-up boots in four colours"><span>Boots</span></button>
+                        <button type="button"><img loading="lazy" src="assets/images/rheon/loafers.webp" alt="RHEON FOOTWEAR slip-ons in tan, brown and black"><span>Slip-ons</span></button>
+                    </div>
+                </article>
+                <article class="panel"><h3>Badminton</h3>
+                    <strong>Badminton Boys' Team — Vice Captain</strong>
+                    <p>I competed in badminton at the Sri Lanka University Games (SLUG) and inter-university sports competitions, winning matches at university level.</p></article>
+                <article class="panel"><h3>Chess and Strategy</h3>
+                    <strong>School and university competitions</strong>
+                    <p>I won zonal-level chess matches at school and have since won many matches within the University of Vavuniya. I especially enjoy adapting my strategy when an opponent makes an unexpected move.</p></article>
+                
+            </div>
+
+            
+            <p>On campus, I take part in university society activities and lead group projects.</p>
+            <div id="gallery" hidden><h3>Photography</h3></div>
+        </section>
+        <section class="section container" id="blog" hidden>
+            <h2>Insights &amp; Ideas</h2>
+            <p class="notice">Insights, ideas and experiences from my journey through technology and continuous learning. Articles coming soon.</p>
+        </section>
+        <section class="section container" id="contact" aria-labelledby="contact-heading">
+            <div class="contact-info">
+                <span class="contact-availability">Open to opportunities</span>
+                <h2 id="contact-heading">Let's Connect</h2>
+                <p>Have an internship opportunity or a project in mind? I'd love to hear what you're working on and how I could help.</p>
+                <div class="contact-email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zM2 5l10 8L22 5"/></svg>
+                    <a href="mailto:sesath15@gmail.com">sesath15@gmail.com</a>
+                    <button type="button" id="copyEmail" hidden>Copy email</button>
+                </div>
+                <span id="emailNotice" role="status"></span>
+                <div class="contact-profiles">
+                    <a href="https://www.linkedin.com/in/nimsara-sesath-rajapaksha-2b4492306" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM7 10v7M7 7h.1M11 17v-7m0 3c0-4 6-4 6 0v4"/></svg> LinkedIn <span aria-hidden="true">&#8599;</span></a>
+                    <a href="https://github.com/Nimsara-Rajapaksha" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg> GitHub <span aria-hidden="true">&#8599;</span></a>
+                </div>
+                <div class="contact-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Gampaha, Western Province, Sri Lanka</div>
+            </div>
+            <form class="panel" method="post" hidden aria-labelledby="message-heading">
+                <h3 id="message-heading">Write a message</h3>
+                <div class="contact-fields">
+                    <label>Full name<input required name="name" autocomplete="name" placeholder="Your name" maxlength="100"></label>
+                    <label>Email address<input required name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254"></label>
+                </div>
+                <label>Subject<input required name="subject" placeholder="What would you like to discuss?" maxlength="150"></label>
+                <label>Message<textarea required name="message" rows="4" placeholder="Tell me a little about your idea or opportunity." maxlength="3000"></textarea></label>
+                <p role="status">Review and send your draft in your email app.</p>
+                <div class="contact-actions">
+                    <button class="btn btn-primary" type="submit">Open email app</button>
+                    <button type="button" class="btn btn-outline" id="copyDraft">Copy message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <strong>Nimsara Rajapaksha · Technology with Purpose.</strong>
+        <div class="social-links"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#beyond">Beyond Technology</a><a href="#contact">Contact</a></div>
+        <div class="social-links">
+
+                    <a href="https://www.linkedin.com/in/nimsara-sesath-rajapaksha-2b4492306"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://github.com/Nimsara-Rajapaksha"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="mailto:sesath15@gmail.com">sesath15@gmail.com</a></div>
+        <p>© <span id="year">2026</span> Nimsara Rajapaksha.</p>
+    </footer>
+    <dialog aria-label="Image viewer">
+        <form method="dialog"><button class="btn btn-outline">Close ×</button></form>
+        <img alt="">
+        <p aria-live="polite"></p>
+        <button class="btn btn-outline">Previous</button>
+        <button class="btn btn-outline">Next</button>
+    </dialog>
+    <a href="#home" id="topLink" aria-label="Back to top" hidden>↑</a>
+</body>
+</html>
+
