@@ -516,7 +516,12 @@ collection("#blog",portfolio.articles,(grid,item) => {
         const details = add(card,"details");
         add(details,"summary","Read article");
         add(details,"p",item.body);
-    } else if (valid(item.url)) add(card,"a","Read article").href = item.url;
+    } else if (valid(item.url)) {
+        const link = add(card,"a","Read article");
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+    }
 });
 
 const viewer = $("dialog:not(.project-study)");
